@@ -66,4 +66,5 @@ Built a **single-page interactive Customer Behavior Dashboard** on top of the My
 - **Pie chart** for Sale by Age Category and **donut chart** for Sale by Category to show revenue distribution across demographics and product groups.
 - **Bar chart** for Orders by Shipping Type to compare performance of Express, Standard, 2-Day, Next Day Air, Free Shipping, and Store Pickup.
 - **Added slicers** for Gender, Subscription Status, and Discount Applied so users can quickly filter the entire dashboard and explore behavior for specific customer segments.
+  
 ![Dashboard Preview](https://github.com/Nags-Analytics-007/Customer_Behavior/blob/main/Screenshot_customer_behavior_PBI.png)
